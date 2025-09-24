@@ -1,1 +1,2 @@
-# https-github.com-u10023-u10023.github.io
+All of 0023's CSS will be posted here.
+CSS will be updated everytime the game's UI changes
